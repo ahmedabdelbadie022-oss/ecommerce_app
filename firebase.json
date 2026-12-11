@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ecommerce-app-p06",
+          "appId": "1:983016131005:android:5f92dc8821205ae0ffead4",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ecommerce-app-p06",
+          "configurations": {
+            "android": "1:983016131005:android:5f92dc8821205ae0ffead4",
+            "windows": "1:983016131005:web:857f56e5fcfd23a1ffead4"
+          }
+        }
+      }
+    }
+  }
+}
